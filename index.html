@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Image Gallery</h1>
+    </div>
+    <div class="full-img" id="fullImgBox">
+      <img src="images/img1.avif" id="fullImg" />
+      <span class="close-btn" onclick="closeFullImg()">X</span>
+      <span class="nav-btn prev" onClick="changeImage(-1)">❮</span>
+      <span class="nav-btn next" onClick="changeImage(1)">❯</span>
+    </div>
+
+    <div class="img-gallery">
+      <img src="images/img1.avif" alt="Image 1" onclick="openFullImg(this.src)"/>
+      <img src="images/img2.avif" alt="Image 2" onclick="openFullImg(this.src)"/>
+      <img src="images/img3.avif" alt="Image 3" onclick="openFullImg(this.src)"/>
+      <img src="images/img4.avif" alt="Image 4" onclick="openFullImg(this.src)"/>
+      <img src="images/img5.avif" alt="Image 5" onclick="openFullImg(this.src)"/>
+      <img src="images/img6.avif" alt="Image 6" onclick="openFullImg(this.src)"/>
+      <img src="images/img7.avif" alt="Image 7" onclick="openFullImg(this.src)"/>
+      <img src="images/img8.avif" alt="Image 8" onclick="openFullImg(this.src)"/>
+      <img src="images/img9.avif" alt="Image 9" onclick="openFullImg(this.src)"/>
+      <img src="images/img10.avif" alt="Image 10" onclick="openFullImg(this.src)"/>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
